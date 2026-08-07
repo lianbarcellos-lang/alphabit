@@ -57,7 +57,19 @@ Legenda:
 | 30 | Cards de eventos com link real para detalhe | Vitrine e detalhe | Sim | Sim | Concluido |
 | 31 | Deploy Railway com dominio geektop.store | Projeto implementado | Sim | Sim | Concluido |
 | 32 | Documentacao final | Projeto implementado | Sim | Sim | Concluido |
-| 33 | Limpeza final de dados de QA | Testes manuais locais | Parcial | Parcial | Opcional |
+| 33 | Documentacao IHC e acessibilidade | Plano de aulas IHC/Web | Sim | Sim | Concluido |
+| 34 | Limpeza final de dados de QA | Testes manuais locais | Parcial | Parcial | Opcional |
+
+## Complementos de IHC/Web
+
+Os documentos abaixo conectam o GeekTop ao plano de aulas de Desenvolvimento Web e IHC:
+
+- `docs/ihc_usabilidade.md`: usuarios, fluxos, principios de IHC e decisoes de usabilidade.
+- `docs/acessibilidade.md`: recursos existentes, pendencias e checklist de acessibilidade.
+- `docs/avaliacao_interface.md`: avaliacao heuristica da interface.
+- `docs/dispositivos_entrada_saida.md`: teclado, mouse, toque, camera, upload, QR Code e drag/drop.
+- `docs/multimidia_hipermidia.md`: imagens, banners, carrossel, mapa, QR Code e links.
+- `docs/checklist_ihc_web.md`: resumo geral por tema do plano de aulas.
 
 ## Ordem recomendada para futuras melhorias
 

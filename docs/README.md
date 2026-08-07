@@ -47,6 +47,12 @@ Sistema de venda e vitrine de eventos geek/anime com API em .NET 9, banco SQLite
 - `docs/metricas_qualidade.md`: metricas de qualidade.
 - `docs/slo.md`: ficha de SLO.
 - `docs/error_budget_policy.md`: politica em 3 niveis.
+- `docs/ihc_usabilidade.md`: conceitos de IHC e usabilidade aplicados.
+- `docs/acessibilidade.md`: recursos e pendencias de acessibilidade.
+- `docs/avaliacao_interface.md`: avaliacao heuristica da interface.
+- `docs/dispositivos_entrada_saida.md`: dispositivos de entrada e saida usados no sistema.
+- `docs/multimidia_hipermidia.md`: recursos de multimidia e hipermidia.
+- `docs/checklist_ihc_web.md`: checklist geral ligado ao plano de aulas de IHC/Web.
 - `docs/ssdf.md`: praticas de desenvolvimento seguro.
 - `docs/threat_model_e_gates.md`: threat model e gates.
 - `docs/topologia_times.md`: organizacao do grupo.
@@ -303,6 +309,12 @@ Os testes cobrem regras como:
 - histórias de usuário: `docs/historias-usuario.md`
 - roadmap resumido: `docs/roadmap.md`
 - requisitos atualizados: `docs/requisitos.md`
+- IHC e usabilidade: `docs/ihc_usabilidade.md`
+- acessibilidade: `docs/acessibilidade.md`
+- avaliacao de interface: `docs/avaliacao_interface.md`
+- dispositivos de entrada e saida: `docs/dispositivos_entrada_saida.md`
+- multimidia e hipermidia: `docs/multimidia_hipermidia.md`
+- checklist IHC/Web: `docs/checklist_ihc_web.md`
 - pivotagem: `docs/pivotagem.md`
 - roadmap da pivotagem: `docs/roadmap-pivotagem.md`
 - checklist de entrega: `docs/checklist-entrega.md`
